@@ -1,6 +1,3 @@
-MCServer Wiki
-=============
-
 Hi and welcome to the MCServer Wiki page!
 
 What is MCServer?
@@ -27,7 +24,9 @@ These are suitable for people who want to edit the source or have more control o
 
   * Check out the repo with git, or download a zip [here](https://github.com/mc-server/MCServer/archive/master.zip).
 
-===== Useful pages =====
+Useful pages
+------------
+
 Here is a small list of pages you may find useful
   * [[install]]
   * [[installingplugins]]
