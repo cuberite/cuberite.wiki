@@ -29,5 +29,5 @@ Useful pages
 
 Here is a small list of pages you may find useful
   * [[install]]
-  * [[installingplugins]]
-  * [[api | How to create plugins]]
+  * [[Installing Plugins]]
+  * [[Writing a plugin]]
