@@ -28,6 +28,5 @@ Useful pages
 ------------
 
 Here is a small list of pages you may find useful
-  * [[install]]
   * [[Installing Plugins]]
   * [[Writing a plugin]]
