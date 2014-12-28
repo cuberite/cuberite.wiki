@@ -11,19 +11,15 @@ There are lots of places to get MCServer from, including source and compiled ver
 
 **Pre-Built Executables**
 
-These are best if you just want to get started quickly with MCServer
-
-  * Windows: http://mc-server.xoft.cz/
-  * Linux x86: http://ci.berboe.co.uk/job/MCServer%20Linux-x86/ ([Direct Download](http://ci.berboe.co.uk/job/MCServer%20Linux-x86/lastSuccessfulBuild/artifact/trunk/MCServer.tar))
-  * Linux x64: http://ci.berboe.co.uk/job/MCServer%20Linux-x86-64/ ([Direct Download](http://ci.berboe.co.uk/job/MCServer%20Linux-x86-64/lastSuccessfulBuild/artifact/trunk/MCServer.tar))
-  * Linux Soft Float ARM (raspberry pi): http://ci.berboe.co.uk/job/MCServer%20Linux-RasPi%20SoftFloat/ ([Direct Download](http://ci.berboe.co.uk/job/MCServer%20Linux-RasPi%20SoftFloat/lastSuccessfulBuild/artifact/MCServer.tar))
-  * Linux Hard Float ARM (raspberry pi): http://ci.berboe.co.uk/job/MCServer%20Linux-RasPi%20HardFloat/ ([Direct Download](http://ci.berboe.co.uk/job/MCServer%20Linux-RasPi%20HardFloat/lastSuccessfulBuild/artifact/MCServer.tar))
+All pre-build executables can be downloaded from the [website homepage](http://mc-server.org).
 
 **Uncompiled Source**
 
 These are suitable for people who want to edit the source or have more control over how the source is compiled. 
 
-  * Check out the repo with git, or download a zip [here](https://github.com/mc-server/MCServer/archive/master.zip).
+  * Check out the repo with git:
+
+    git clone https://github.com/mc-server/MCServer.git
 
 Useful pages
 ------------
