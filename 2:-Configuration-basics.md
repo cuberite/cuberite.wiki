@@ -1,5 +1,6 @@
 ## Configuration Format
 ## General
+## Plugins
 ## WebAdmin
 ## Worlds
 ### What is world.ini?
