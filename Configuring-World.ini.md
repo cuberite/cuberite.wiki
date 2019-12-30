@@ -1,41 +1,6 @@
+This documentation is outdated! While some configuration options listed here are valid, some don't work anymore. Please visit the [User's Manual](https://book.cuberite.org/#3) for up-to-date information. If you want to help transfer the world documentation to the User's Manual, feel free to create a PR [here](https://github.com/cuberite/users-manual). The long-term goal is to remove this wiki page.
+
 # World.ini 
-This file is stored at each world'​s folder and defines the properties of the world. It defines the spawn position, gamemode, seed, storage and generator properties. Each world can have (and probably should have) a different world.ini settings. MCServer creates this file if it is missing, filling it out with the most basic values.
-
-### [SpawnPosition] section
-Specifies the spawn point for new players. The coordinates are absolute, in blocks, and may be fractional. If any of the values are missing, MCServer provides a default.
-
-| Variable | Meaning |
-| -------- | ------- |
-| X        | X coord of the spawn point |
-| Y        | Y coord of the spawn point |
-| Z        | Z coord of the spawn point |
-
-### [GameMode] section
-This section specifies if the world is a Survival mode or a Creative mode world. An administrative in-game command may override this setting temporarily.
-
-| Variable | Meaning |
-| -------- | ------- |
-| GameMode | 0 means Survival mode, 1 means Creative mode. If not present, Creative mode will be used. |
-
-### [Storage] section 
-MCServer supports several storage schemas. Note that MCServer tries to load chunks from all storage schemas, no matter what this setting is set to. But only the storage set here will be used for saving chunks. This means that a world can be primed with MCA files from a Notchian server and still use the Compact schema for saving.
-
-| Variable | Meaning |
-| -------- | ------- |
-| Schema ​  | Schema used for saving chunks. May be one of "​Default",​ "​Compact",​ "​Anvil"​ and "​Forgetful"​. See table below for their description. If not present, "​Default"​ is used. If not recognized, an info message is output to the server console and "​Default"​ is used and the server lists the available schemas. |
-
-| Schema ​ | File type | Description |
-| ------  | --------- | ----------- |
-| Anvil   | .MCA      | Storage is compatible with other MineCraft-related tools and programs. MCA files are stored in the "​region"​ subfolder of the world folder, and a "​level.dat"​ file is generated inside the world folder. |
-| Compact | .PAK      | Native MCServer schema that takes up a bit less space than Anvil and generally loads and saves a tiny bit faster. This schema is also cached, so it performs less Disk IO operations than Anvil (but takes up more RAM) |
-| Forgetful | (none) ​ | Doesn'​t save chunks. Changes to the world are lost as soon as the chunks are unloaded. May be useful for read-only public servers. Note that MCServer will still load chunks using other schemas, so this actually makes sense :) |
-
-### [Seed] section 
-Contains the world'​s seed, used in the random generators when generating new chunks. Two worlds with the same seed (and same generator settings) generate the same world.
-
-| Variable | Meaning |
-| -------- | ------- |
-| Seed     | 32-bit integer used to seed the random generator. If not present, MCServer will generate a random seed. |
 
 ### [Plants] section 
 Several plant parameters can be configured, such as whether they are can be grown using bonemeal, and for cacti and sugarcane, their height:
